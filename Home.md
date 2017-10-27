@@ -1,11 +1,11 @@
 Welcome to the Tic-Tac-Toe-Board-Game- wiki!
 To daily commit:
 
-`git add .
+`git add .`
 
-git commit -m "commit message"
+`git commit -m "commit message"
 
-git push`
+`git push`
 
 To get most current code
 
