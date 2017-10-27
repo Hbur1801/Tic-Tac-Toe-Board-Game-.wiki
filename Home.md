@@ -3,7 +3,7 @@ To daily commit:
 
 `git add .`
 
-`git commit -m "commit message"
+`git commit -m "commit message"`
 
 `git push`
 
